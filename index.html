@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo"></div>
+        <div class="header__container">
+            <nav class="header__nav">
+                <ul class="header__menu">
+                <li class="header__item header__item--home">HOME</li>
+                <li class="header__item header__item--menu">
+                    MENU
+                    <div class="menu-dropdown">
+                        <div class="menu-dropdown__content">
+                            <div class="menu-dropdown__column">
+                                 <div class="menu-dropdown__item">
+                                    <div class="menu-dropdown__image menu-dropdown__image--1"></div>
+                                    <div class="menu-dropdown__text">
+                                         <div class="menu-dropdown__title">Pepperoni</div>
+                                          <div class="menu-dropdown__price">$12.99</div>
+                                    </div>
+                                 </div>
+                                  <div class="menu-dropdown__item">
+                                     <div class="menu-dropdown__image menu-dropdown__image--2"></div>
+                                    <div class="menu-dropdown__text">
+                                         <div class="menu-dropdown__title">Vegetarian</div>
+                                          <div class="menu-dropdown__price">$12.99</div>
+                                 </div>
+                                  </div>
+                                   <div class="menu-dropdown__item">
+                                      <div class="menu-dropdown__image menu-dropdown__image--3"></div>
+                                    <div class="menu-dropdown__text">
+                                         <div class="menu-dropdown__title">Specialty</div>
+                                          <div class="menu-dropdown__price">$12.99</div>
+                                 </div>
+                                   </div>
+                            </div>
+                            <div class="menu-dropdown__column">
+                                <div class="menu-dropdown__item">
+                                    <div class="menu-dropdown__image menu-dropdown__image--4"></div>
+                                    <div class="menu-dropdown__text">
+                                         <div class="menu-dropdown__title">Ham & Cheese</div>
+                                          <div class="menu-dropdown__price">$12.99</div>
+                                    </div>
+                                </div>
+                                <div class="menu-dropdown__item">
+                                  <div class="menu-dropdown__image menu-dropdown__image--5"></div>
+                                   <div class="menu-dropdown__text">
+                                         <div class="menu-dropdown__title">Onion</div>
+                                          <div class="menu-dropdown__price">$12.99</div>
+                                    </div>
+                                </div>
+                                <div class="menu-dropdown__item">
+                                  <div class="menu-dropdown__image menu-dropdown__image--6"></div>
+                                   <div class="menu-dropdown__text">
+                                         <div class="menu-dropdown__title">Margheritapizza</div>
+                                          <div class="menu-dropdown__price">$12.99</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                         <div class="menu-dropdown__categories">
+                            <ul>
+                                <li class="menu-dropdown__category">Menu List</li>
+                                <li class="menu-dropdown__category">Menu Grid</li>
+                                <li class="menu-dropdown__category">Special Pizza</li>
+                                <li class="menu-dropdown__category">All Pizza</li>
+                            </ul>
+                         </div>
+                </li>
+                <li class="header__item header__item--blog">
+                    BLOG
+                    <div class="blog-dropdown">
+                        <ul class="blog-dropdown__list">
+                            <li class="blog-dropdown__item">Blog Leftstyle</li>
+                            <li class="blog-dropdown__item">Blog Rightstyle</li>
+                            <li class="blog-dropdown__item">Blog Detail</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="header__item header__item--reservation">RESERVATION</li>
+                <li class="header__item header__item--pages">
+                    PAGES
+                     <div class="pages-dropdown">
+                        <ul class="pages-dropdown__list">
+                            <li class="pages-dropdown__item">About Us</li>
+                            <li class="pages-dropdown__item">Contact</li>
+                            <li class="pages-dropdown__item">Shop Grid</li>
+                            <li class="pages-dropdown__item">404</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="header__item header__item--phone">
+                    <div class="header__icon header__icon--phone">
+                        <div class="header__icon-part header__icon-part--primary"></div>
+                        <div class="header__icon-part header__icon-part--secondary"></div>
+                    </div>
+                    <div class="header__text">+91 123 456 789</div>
+                </li>
+                <li class="header__item header__item--cart">
+                    <div class="header__icon header__icon--cart">
+                         <div class="header__icon-part header__icon-part--primary"></div>
+                         <div class="header__icon-part header__icon-part--secondary"></div>
+                    </div>
+                    <div class="header__text">0 items - $0.00
+                        <div class="cart-dropdown">
+                            <div class="cart-dropdown__item">
+                                <div class="cart-dropdown__image"></div>
+                                <div class="cart-dropdown__details">
+                                     <div class="cart-dropdown__name">MARGHERITA PIZZA</div>
+                                      <div class="cart-dropdown__price">$14.99</div>
+                                       <div class="cart-dropdown__quantity">Qty:
+                                        <div class="cart-dropdown__quantity-value">1</div>
+                                       </div>
+                                </div>
+                                <div class="cart-dropdown__remove"></div>
+                            </div>
+                            <div class="cart-dropdown__divider"><hr></div>
+                            <div class="cart-dropdown__item">
+                                 <div class="cart-dropdown__image"></div>
+                                <div class="cart-dropdown__details">
+                                         <div class="cart-dropdown__name">GREEK PIZZA</div>
+                                      <div class="cart-dropdown__price">$14.99</div>
+                                       <div class="cart-dropdown__quantity">Qty:
+                                        <div class="cart-dropdown__quantity-value">1</div>
+                                </div>
+                                </div>
+                                <div class="cart-dropdown__remove"></div>
+                            </div>
+                            <div class="cart-dropdown__divider"><hr></div>
+                            <div class="cart-dropdown__summary">
+                                <div class="cart-dropdown__subtotal">
+                                    <div class="cart-dropdown__label">Cart Subtotal</div>
+                                    <div class="cart-dropdown__total-price">$29.98</div>
+                                </div>
+                                 <div class="cart-dropdown__actions">
+                                    <div class="cart-dropdown__action">
+                                         <div class="cart-dropdown__button cart-dropdown__button--cart">CART</div>
+                                    </div>
+                                    <div class="cart-dropdown__action">
+                                         <div class="cart-dropdown__button cart-dropdown__button--checkout">CHEKOUT</div>
+                                    </div>
+                                 </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="header__item header__item--order">
+                    <div class="header__order-button">ORDER ONLINE</div>
+                </li>
+                </ul>
+             <div class="header__mobile-toggle">
+                <div class="header__mobile-menu">
+                    <div class="header__mobile-item">HOME</div>
+                    <div class="header__mobile-item header__mobile-item--has-submenu">
+                        <div class="header__mobile-text">MENU
+                            <ul class="header__mobile-submenu">
+                                <li class="header__mobile-subitem">Menu List</li>
+                                <li class="header__mobile-subitem">Menu Grid</li>
+                                <li class="header__mobile-subitem">Special Pizza</li>
+                                <li class="header__mobile-subitem">All Pizza</li>
+                            </ul>
+                        </div>
+                        <div class="header__mobile-icon"></div>
+                    </div>
+                    <div class="header__mobile-item header__mobile-item--has-submenu">
+                        <div class="header__mobile-text">BLOG
+                            <ul class="header__mobile-submenu">
+                                <li class="header__mobile-subitem">Blog Leftside</li>
+                                <li class="header__mobile-subitem">Blog Rightside</li>
+                                <li class="header__mobile-subitem">Blog Detail</li>
+                            </ul>
+                        </div>
+                        <div class="header__mobile-icon"></div>
+                    </div>
+                    <div class="header__mobile-item">RESERVATION</div>
+                    <div class="header__mobile-item header__mobile-item--has-submenu">
+                        <div class="header__mobile-text">PAGES
+                            <ul class="header__mobile-submenu">
+                                <li class="header__mobile-subitem">About Us</li>
+                                <li class="header__mobile-subitem">Contact</li>
+                                <li class="header__mobile-subitem">Shop Grid</li>
+                                <li class="header__mobile-subitem">404</li>
+                            </ul>
+                        </div>
+                        <div class="header__mobile-icon"></div>
+                    </div>
+                </div>
+             </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__content">
+                 <div class="hero__title-container">
+                    <h1 class="hero__title">QUALITY F<span class="hero__title-accent">OO</span>DS</h1>
+                 </div>
+                  <div class="hero__subtitle-container">
+                    <h2 class="hero__subtitle">HEALTHY FOOD FOR HEALTHY BODY</h2>
+                  </div>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__background"></div>
+                <div class="hero__pizza hero__pizza--1"></div>
+                <div class="hero__pizza hero__pizza--2"></div>
+                <div class="hero__pizza hero__pizza--3"></div>
+                <div class="hero__pizza hero__pizza--4"></div>
+                <div class="hero__bottom"></div>
+            </div>
+         </section>
+
+         <section class="features">
+               <div class="features__container">
+                <div class="features__item">
+                     <div class="features__icon features__icon--order"></div>
+                      <div class="features__title">ORDER YOUR FOOD</div>
+                       <div class="features__description">Lorem ipsum dolor sit amet,
+                         consectetur adipisicing elit, sed do eius-Lorem 
+                         ipsum dolor sit amet, consectetur adipisicing elit, 
+                         sed do eius-Lorem ipsum dolor sit amet, 
+                         consectetur adipisicing elit, sed do eius-</div>
+                </div>
+                <div class="features__item">
+                        <div class="features__icon features__icon--delivery"></div>
+                        <div class="features__title">DELIVERY OR PICK UP</div>
+                        <div class="features__description">Lorem ipsum dolor sit amet,
+                         consectetur adipisicing elit, sed do eius-Lorem 
+                         ipsum dolor sit amet, consectetur adipisicing elit, 
+                         sed do eius-Lorem ipsum dolor sit amet, 
+                         consectetur adipisicing elit, sed do eius-</div>
+                </div>
+                <div class="features__item">
+                        <div class="features__icon features__icon--recipe"></div>
+                        <div class="features__title">DELICIOUS RECEIPE</div>
+                        <div class="features__description">Lorem ipsum dolor sit amet,
+                         consectetur adipisicing elit, sed do eius-Lorem 
+                         ipsum dolor sit amet, consectetur adipisicing elit, 
+                         sed do eius-Lorem ipsum dolor sit amet, 
+                         consectetur adipisicing elit, sed do eius-</div>
+                </div>
+            </div>
+         </section>
+
+         <section class="specialty">
+            <div class="specialty__top"></div>
+            <div class="specialty__header">
+                <div class="specialty__subtitle">Fresh From Pizzon</div>
+                <div class="specialty__title">OUR SPECIALITY</div>
+            </div>
+            <div class="specialty__content">
+                <div class="specialty__items">
+                    <div class="specialty__item">
+                         <div class="specialty__image specialty__image--1"></div>
+                          <div class="specialty__name">MEXICAN GREEN WAVE</div>
+                    </div>
+                    <div class="specialty__item">
+                        <div class="specialty__image specialty__image--2"></div>
+                          <div class="specialty__name">DOUBLE CHEESE PIZZA</div>
+                    </div>
+                    <div class="specialty__item">
+                        <div class="specialty__image specialty__image--3"></div>
+                          <div class="specialty__name">MARGHERITA PIZZA</div>
+                    </div>
+                </div>
+                <div class="specialty__action">
+                    <div class="specialty__button">VIEW MORE</div>
+                </div>
+            </div>
+         </section>
+
+         <section class="menu-section">
+            <div class="menu-section__top"></div>
+                <div class="menu-section__header">
+                <div class="menu-section__subtitle">Fresh From Pizzon</div>
+                <div class="menu-section__title">OUR SPECIAL MENU</div>
+            </div>
+            <div class="menu-section__categories">
+                 <div class="menu-section__category-menu">
+                    <div class="menu-section__category menu-section__category--active">ALL</div>
+                    <div class="menu-section__category">DRINKS</div>
+                    <div class="menu-section__category">SALADS</div>
+                    <div class="menu-section__category">PASTA</div>
+                    <div class="menu-section__category">BURGERS</div>
+                    <div class="menu-section__category">DESERTS</div>
+                    <div class="menu-section__category">PIZZAS</div>
+                 </div>
+            </div>
+
+            <div class="menu-section__items">
+                <div class="menu-section__item">
+                    <div class="menu-section__item-image menu-section__item-image--1"></div>
+                    <div class="menu-section__item-name">MARGHERITA PIZZA</div>
+                    <div class="menu-section__item-description">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                    <div class="menu-section__item-price">$20.50</div>
+                </div>
+                <div class="menu-section__item">
+                    <div class="menu-section__item-image menu-section__item-image--2"></div>
+                    <div class="menu-section__item-name">RUM WITH SODA</div>
+                    <div class="menu-section__item-description">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                    <div class="menu-section__item-price">$20.50</div>
+                </div>
+                <div class="menu-section__item">
+                    <div class="menu-section__item-image menu-section__item-image--3"></div>
+                    <div class="menu-section__item-name">CEASER SALAD</div>
+                    <div class="menu-section__item-description">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                    <div class="menu-section__item-price">$20.50</div>
+                </div>
+                <div class="menu-section__item">
+                    <div class="menu-section__item-image menu-section__item-image--4"></div>
+                    <div class="menu-section__item-name">SEA FOOD PASTA</div>
+                    <div class="menu-section__item-description">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                    <div class="menu-section__item-price">$20.50</div>
+                </div>
+            </div>
+            
+            <div class="menu-section__items">
+                <div class="menu-section__item">
+                    <div class="menu-section__item-image menu-section__item-image--5"></div>
+                    <div class="menu-section__item-name">CHOCOLATE COOKIES</div>
+                    <div class="menu-section__item-description">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                    <div class="menu-section__item-price">$20.50</div>
+                </div>
+                <div class="menu-section__item">
+                    <div class="menu-section__item-image menu-section__item-image--6"></div>
+                    <div class="menu-section__item-name">PEPPERONI PIZZA</div>
+                    <div class="menu-section__item-description">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                    <div class="menu-section__item-price">$20.50</div>
+                </div>
+                <div class="menu-section__item">
+                    <div class="menu-section__item-image menu-section__item-image--7"></div>
+                    <div class="menu-section__item-name">BISMARCK PIZZA</div>
+                    <div class="menu-section__item-description">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</div>
+                    <div class="menu-section__item-price">$20.50</div>
+                </div>
+                <div class="menu-section__item">
+                    <div class="menu-section__item-image menu-section__item-image--8"></div>
+                    <div class="menu-section__item-name">VALDOSTANA PIZZA</div>
+                    <div class="menu-section__item-description">Lorem Ipsum is simply dummy text of the printing and typesetting industry. </div>
+                    <div class="menu-section__item-price">$20.50</div>
+                </div>
+            </div>
+            <div class="menu-section__bottom"></div>
+         </section>
+
+         <section class="booking">
+           <div class="booking__info">
+            <div class="booking__subtitle">Fresh From Pizzon</div>
+            <div class="booking__title">BOOK ONLINE</div>
+             <div class="booking__description">Sit amet, consectetur adipiscing 
+                elit quisque eget maximus velit, non eleifend libero 
+                curabitur dapibus mauris sed leo cursus aliquetcras 
+                suscipit. Sit amet, consectetur adipiscing elit quisque 
+                eget maximus velit, non eleifend libero curabitur</div>
+                <div class="booking__contact">
+                     <div class="booking__contact-icon"></div>
+                      <div class="booking__contact-number">+91   123   456   789   0</div>
+                </div>
+           </div>
+           <div class="booking__form-container">
+            <form class="booking__form">
+            <label for="n" class="booking__form-label">BOOK A TABLE</label>
+            <input type="text" placeholder="Name" class="booking__form-input">
+            <br>
+            <input type="email" placeholder="Email" class="booking__form-input">
+            <div class="booking__form-select">How many persons?
+                <div class="booking__dropdown">
+                    <div class="booking__dropdown-option">Person5</div>
+                    <div class="booking__dropdown-option">Person4</div>
+                    <div class="booking__dropdown-option">Person3</div>
+                </div>
+            </div>
+            <input type="text" class="booking__form-input" placeholder="Date">
+            </form>
+            <button class="booking__button">BOOK NOW</button>
+           </div>
+         </section>
+
+         <section class="chefs">
+            <div class="chefs__top"></div>
+            <div class="chefs__header">
+                <div class="chefs__subtitle">Meet our experts</div>
+                <div class="chefs__title">OUR BEST CHEF</div>
+            </div>
+            <div class="chefs__gallery">
+                <div class="chefs__nav chefs__nav--prev">
+                    <div class="chefs__nav-icon"></div>
+                </div>
+                <div class="chefs__profile">
+                    <div class="chefs__image chefs__image--1"></div>
+                    <div class="chefs__name">JOHN DOE</div>
+                    <div class="chefs__position">Sous Chef</div>
+                </div>
+                <div class="chefs__profile">
+                    <div class="chefs__image chefs__image--2"></div>
+                    <div class="chefs__name">JOHN DOE</div>
+                    <div class="chefs__position">Sous Chef</div>
+                </div>
+                <div class="chefs__profile">
+                    <div class="chefs__image chefs__image--3"></div>
+                    <div class="chefs__name">JOHN DOE</div>
+                    <div class="chefs__position">Sous Chef</div>
+                </div>
+                <div class="chefs__profile">
+                    <div class="chefs__image chefs__image--4"></div>
+                    <div class="chefs__name">JOHN DOE</div>
+                    <div class="chefs__position">Sous Chef</div>
+                </div>
+                <div class="chefs__nav chefs__nav--next">
+                     <div class="chefs__nav-icon"></div>
+                </div>
+            </div>
+            <div class="chefs__bottom"></div>
+          </section>
+
+          <section class="news">
+                <div class="news__header">
+                    <div class="news__subtitle">Resent Events</div>
+                    <div class="news__title">LATEST NEWS</div>
+                </div>
+                <div class="news__articles">
+                    <div class="news__spacer"></div>
+                    <div class="news__article">
+                        <div class="news__image">
+                            <div class="news__date">
+                            <div class="news__day">15  </div>
+                           <div class="news__month">JUNE </div>
+                           </div>
+                        </div>
+                        <div class="news__meta">
+                            <div class="news__author">By - John Doe</div>
+                            <div class="news__comments">0 Comments</div>
+                        </div>
+                        <div class="news__headline"> POSSESSION SO COMPARISON INQUIETUDE HE CONVICTION</div>
+                        <div class="news__link"><a href="https://themes.templatescoder.com/pizzon/html/demo/1-2/02-Classic/blog-detail.html">READ MORE</a></div>
+                    </div>
+                    <div class="news__article">
+                        <div class="news__image">
+                            <div class="news__date">
+                            <div class="news__day">15  </div>
+                           <div class="news__month">JUNE </div>
+                           </div></div>
+                        <div class="news__meta">
+                            <div class="news__author">By - John Doe</div>
+                            <div class="news__comments">0 Comments</div>
+                        </div>
+                        <div class="news__headline"> POSSESSION SO COMPARISON INQUIETUDE HE CONVICTION</div>
+                        <div class="news__link"><a href="https://themes.templatescoder.com/pizzon/html/demo/1-2/02-Classic/blog-detail.html">READ MORE</a></div>
+                    </div>
+                    <div class="news__article">
+                        <div class="news__image">
+                            <div class="news__date">
+                            <div class="news__day">15  </div>
+                           <div class="news__month">JUNE </div>
+                           </div>
+                        </div>
+                        <div class="news__meta">
+                            <div class="news__author">By - John Doe</div>
+                            <div class="news__comments">0 Comments</div>
+                        </div>
+                        <div class="news__headline"> POSSESSION SO COMPARISON INQUIETUDE HE CONVICTION </div>
+                        <div class="news__link"><a href="https://themes.templatescoder.com/pizzon/html/demo/1-2/02-Classic/blog-detail.html">READ MORE</a></div>
+                    </div>
+                    <div class="news__spacer"></div>
+                </div>
+                <div class="news__divider"></div>
+                 <div class="news__bottom"></div>
+          </section>
+
+          <section class="testimonials">
+            <div class="testimonials__header">
+                <div class="testimonials__subtitle">What Say Our Clients</div>
+                <div class="testimonials__title">CUSTOMER REVIEWS</div>
+            </div>
+            <div class="testimonials__content">
+                <div class="testimonials__client">
+                    <div class="testimonials__avatar"></div>
+                    <div class="testimonials__client-name">JOHN DOE</div>
+                </div>
+                <div class="testimonials__text">
+                     <div class="testimonials__icon"></div>
+                        <div class="testimonials__quote">The one day when the lady met this 
+                            fellow and they knew it was much more than a hunch the 
+                            first mate and his Skipper too will do their comforta 
+                            The one day when the lady met this fellow and they knew 
+                            it was much more than a hunch the first mate and his Skipper
+                             too will do their comforta The one day when the lady met 
+                             this fellow and they knew it was much </div>
+                        <div class="testimonials__author">
+                            <span class="testimonials__author-name">JOHN DOE</span>
+                            <span class="testimonials__author-title">- designer</span>
+                        </div>
+                     </div>
+            </div>
+                     <div class="testimonials__bottom"></div>
+          </section>
+
+          <section class="about">
+                 <div class="about__content">
+                    <div class="about__subtitle">Delicious Restaurant</div>
+                    <div class="about__title">ABOUT PIZZON</div>
+                    <div class="about__description">Sit amet, consectetur adipiscing 
+                        elit quisque eget maximus velit, non eleifend libero
+                        curabitur dapibus mauris sed leo cursus aliquetcras
+                        suscipit. Sit amet, consectetur adipiscing elit quisque 
+                        eget maximus velit, non eleifend libero curabitur Sit amet,
+                        consectetur adipiscing elit quisque eget maximus velit, non 
+                        eleifend libero curabitur dapibus mauris sed leo cursus 
+                        aliquetcras suscipit. Sit amet, consectetur adipiscing
+                        elit quisque eget maximus velit, non eleifend libero curabitur</div>
+                    <div class="about__action">
+                        <div class="about__button">VIEW MORE</div>
+                    </div>
+                 </div>
+                 <div class="about__image"></div>
+           </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer__container">
+        <div class="footer__content">
+            <div class="footer__section">
+                <div class="footer__logo"></div>
+                <div class="footer__address">20 Carrochan Rd, Balloch, Alexandria G83 8EG, UK <br> 69QJ+2F Alexandria, United Kingdom</div>
+                <div class="footer__contact">
+                    <div class="footer__contact-label">PHONE-</div>
+                    <div class="footer__contact-value">+91   123   456   789   0,</div>
+                    <div class="footer__contact-value">+91   123   456   789   0</div>
+                </div>
+                <div class="footer__contact">
+                    <div class="footer__contact-label">EMAIL       -</div>
+                    <div class="footer__contact-value">info@gmail.com</div>
+                </div>
+            </div>
+            <div class="footer__section">
+                <div class="footer__title">OPENING HOURS</div>
+                <div class="footer__schedule"> 
+                    <div class="footer__days">Mon - Tues :</div>
+                    <div class="footer__hours">6.00 am - 10.00 pm</div>
+                </div>
+                <div class="footer__schedule">
+                    <div class="footer__days">Wednes - Tues :</div>
+                    <div class="footer__hours">6.00 am - 10.00 pm</div>
+                </div>
+                <div class="footer__schedule">
+                    <div class="footer__days">Lunch :</div>
+                    <div class="footer__hours">Everyday</div>
+                </div>
+                <div class="footer__schedule">
+                    <div class="footer__days">Sunday :</div>
+                    <div class="footer__hours">Closed</div>
+                </div>
+            </div>
+            <div class="footer__section">
+                 <div class="footer__title">USEFUL LINKS</div>
+                 <div class="footer__link">Privacy Policy</div>
+                 <div class="footer__link">Order Tracking</div>
+                 <div class="footer__link">Warranty and Services</div>
+                 <div class="footer__link">About</div>
+                 <div class="footer__link">Contact Us</div>
+                 <div class="footer__link">Wishlist</div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+             <div class="footer__divider"><hr></div>
+              <div class="footer__bottom-content">
+                <div class="footer__copyright">
+                    <span class="footer__copyright-text"> Pizzon all Rights Reserved. Designed by</span>
+                    <a href="https://themes.templatescoder.com/pizzon/html/demo/1-2/02-Classic/index.html#"><span class="footer__designer">TemplatesCoder</span></a>
+                </div>
+                <div class="footer__social">
+                    <div class="footer__social-icon footer__social-icon--1"></div>
+                    <div class="footer__social-icon footer__social-icon--2"></div>
+                    <div class="footer__social-icon footer__social-icon--3"></div>
+                    <div class="footer__social-icon footer__social-icon--4"></div>
+                </div>
+              </div>
+        </div>
+        </div>
+     </footer>
+</body>
+</html>
